@@ -1,2 +1,4 @@
 # github-badges
-Learning Github Badges
+My first Github badge practice.
+
+Learning Github Badges.
